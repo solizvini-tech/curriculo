@@ -1,0 +1,52 @@
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+body {
+    background-color: rgb(229, 225, 234);
+
+
+}
+
+h2 {
+    text-align: center;
+
+}
+
+.direita {
+
+    float: right;
+    margin-left: 15px;
+    margin-top: -853px;
+
+}
+
+.legenda {
+    text-align: right;
+    margin-top: -553px;
+
+}
+
+.foto {
+
+    left: 300px;
+
+
+}
+
+.opa {
+
+    text-align: center;
+
+
+}
+
+.linkao {
+    text-align: center;
+    left: 50px;
+
+
+
+
+}
